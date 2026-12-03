@@ -1,0 +1,24 @@
+[30-Sep-2024 09:52:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php on line 15
+[30-Sep-2024 10:06:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php on line 15
+[30-Sep-2024 10:11:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php on line 15
+[01-Oct-2024 23:35:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php on line 15
+[01-Oct-2024 23:48:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php on line 15
+[02-Oct-2024 08:02:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/wphtmlco/bestwpware.com/themes-wp/kulan/wp-content/themes/kulan/index.php on line 15
